@@ -1,0 +1,8 @@
+int main(void) {
+    point p1 = {0, 0};
+    point p2 = {3, 4};
+    int result = manhattan(p1, p2);
+    printf("Manhattan distance between (%d, %d) and (%d, %d) = %d\n", 
+           p1.x, p1.y, p2.x, p2.y, result);
+    return 0;
+}
